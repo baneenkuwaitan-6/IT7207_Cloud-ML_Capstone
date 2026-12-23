@@ -1,0 +1,43 @@
+{
+    "model_name": "Random Forest",
+    "model_version": "1.0.0",
+    "problem": "Predictive maintenance - machine failure classification",
+    "target": "Machine failure",
+    "target_values": {
+        "0": "No failure",
+        "1": "Failure"
+    },
+    "features": [
+        "Type",
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]"
+    ],
+    "categorical_features": [
+        "Type"
+    ],
+    "numerical_features": [
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]"
+    ],
+    "allowed_machine_types": [
+        "L",
+        "M",
+        "H"
+    ],
+    "threshold": 0.5,
+    "training_random_state": 42,
+    "split": {
+        "training": "70%",
+        "validation": "15%",
+        "testing": "15%"
+    },
+    "python_version": "3.10.20 | packaged by conda-forge | (main, Jun 11 2026, 03:31:56) [GCC 14.3.0]",
+    "pandas_version": "2.3.3",
+    "scikit_learn_version": "1.7.2"
+}
